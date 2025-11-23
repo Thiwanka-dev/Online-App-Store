@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    background-color: #f4f4f4;
+    background-image: url('img/privacy.jpg');
+    background-size:cover ;
+    background-position: center;
+    background-attachment: fixed;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header styles */
+h2 {
+    color: #2c3e50;
+    font-size: 2rem;
+    text-align: center;
+}
+
+h3 {
+    color: #2980b9;
+    font-size: 1.5rem;
+    margin-top: 30px;
+}
+
+h4 {
+    color: #16a085;
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+hr {
+    border: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1rem;
+    margin: 10px 0;
+    text-align: justify;
+}
+
+/* List styles */
+ul {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+    list-style-type: disc;
+}
+
+/* Links (Third Party Links section) */
+a {
+    color: #e74c3c;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Additional padding for larger sections */
+h3 + p, h3 + ul {
+    margin-top: 15px;
+}
+
+/* Cookie message styling */
+.cookie-message {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+
+/* Privacy policy footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.85rem;
+    color: #bdc3c7;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+    }
+
+    h4 {
+        font-size: 1.1rem;
+    }
+
+    p {
+        font-size: 0.95rem;
+    }
+}
